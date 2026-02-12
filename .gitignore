@@ -1,0 +1,9 @@
+*.exe
+.venv
+venv
+.idea
+Новая папка
+build
+dist
+*.spec.
+*.json
